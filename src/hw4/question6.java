@@ -12,8 +12,7 @@ public class question6 {
 		for(int i = 0; i < table.length; i++) {
 			max = table[i][0];
 			for(int j = 0; j < table[i].length; j++) {
-//				System.out.print(table[i][j] + " ");
-				if (table[i][j] > max) {
+				if (table[i][j] >= max) {
 					max = table[i][j];
 					record = j;
 				}
@@ -21,9 +20,8 @@ public class question6 {
 			if (max == table[i][0]) {
 				record = 0;
 			}
-			System.out.print((record + 1) + " 號 ");
+			System.out.print((record + 1) + " 號 ");//印出座號要加1的原因是實際座號是從1開始而index從0開始
 			count[record] += 1;
-//			System.out.print(max + " ");
 		}
 		System.out.println();
 		System.out.println("最高分的次數");

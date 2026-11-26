@@ -13,7 +13,6 @@ public class CalTest {
 		try {
 			c.powerXY(x, y);
 		} catch (CalException e) {
-			// TODO Auto-generated catch block
 			e.printStackTrace();
 		}
 		scan.close();
